@@ -1,6 +1,48 @@
 {
  "_events": [
   {
+   "date": "2026-12-02T02:45:12Z",
+   "source": "NLnet open calls page",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://nlnet.nl/propose/"
+  },
+  {
+   "date": "2026-12-02T02:45:12Z",
+   "source": "IDTA submodel template issue activity",
+   "title": "submodel-templates#369 Software Nameplate 1.0.4 Semantic Id Mismatch for IPCommunication",
+   "url": "https://github.com/admin-shell-io/submodel-templates/issues/369"
+  },
+  {
+   "date": "2026-12-02T02:45:12Z",
+   "source": "Digital Data Chain Consortium news",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://digitaldatachain.com/news/"
+  },
+  {
+   "date": "2026-12-02T02:45:12Z",
+   "source": "Fraunhofer IPK Digital Product Passport page (carries no repository link today)",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html"
+  },
+  {
+   "date": "2026-12-02T02:45:12Z",
+   "source": "Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html"
+  },
+  {
+   "date": "2026-12-02T02:45:12Z",
+   "source": "GEFEG BatteryPass Ready, the test environment that partner names",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://batterypass-ready.gefeg.com/"
+  },
+  {
+   "date": "2026-12-02T02:45:12Z",
+   "source": "Eclipse Digital Product Passport project page",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://dpp.eclipse.org/"
+  },
+  {
    "date": "2026-11-30T19:21:45Z",
    "source": "NLnet open calls page",
    "title": "page changed \u2014 worth a look",
@@ -1757,56 +1799,14 @@
    "source": "Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system",
    "title": "page changed \u2014 worth a look",
    "url": "https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html"
-  },
-  {
-   "date": "2026-09-24T11:51:30Z",
-   "source": "NLnet open calls page",
-   "title": "page changed \u2014 worth a look",
-   "url": "https://nlnet.nl/propose/"
-  },
-  {
-   "date": "2026-09-24T11:51:30Z",
-   "source": "IDTA submodel template issue activity",
-   "title": "submodel-templates#332 Smt bugfixes",
-   "url": "https://github.com/admin-shell-io/submodel-templates/pull/332"
-  },
-  {
-   "date": "2026-09-24T11:51:30Z",
-   "source": "Digital Data Chain Consortium news",
-   "title": "page changed \u2014 worth a look",
-   "url": "https://digitaldatachain.com/news/"
-  },
-  {
-   "date": "2026-09-24T11:51:30Z",
-   "source": "Fraunhofer IPK Digital Product Passport page (carries no repository link today)",
-   "title": "page changed \u2014 worth a look",
-   "url": "https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html"
-  },
-  {
-   "date": "2026-09-24T11:51:30Z",
-   "source": "Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system",
-   "title": "page changed \u2014 worth a look",
-   "url": "https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html"
-  },
-  {
-   "date": "2026-09-23T11:42:48Z",
-   "source": "IDTA submodel templates (published)",
-   "title": "new template: Safety Instrumented Functions",
-   "url": "https://github.com/admin-shell-io/submodel-templates/tree/main/published/Safety%20Instrumented%20Functions"
-  },
-  {
-   "date": "2026-09-23T11:42:48Z",
-   "source": "IDTA submodel template issue activity",
-   "title": "submodel-templates#331 SMT SIF",
-   "url": "https://github.com/admin-shell-io/submodel-templates/pull/331"
   }
  ],
  "aas-test-engines": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": []
  },
  "basyx-python": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": [
    "131507958",
    "190143295",
@@ -1820,19 +1820,19 @@
   ]
  },
  "ddcc-news": {
-  "checked": "2026-11-30T19:21:45Z",
-  "hash": "2a5fed49bd03d85b0275e514616afe08b4a9a53291b589932fbd82c57248c774"
+  "checked": "2026-12-02T02:45:12Z",
+  "hash": "ad8948284b26cf0d553466e08397e712d8b49b5e88e90c804ddd0f377a7442a4"
  },
  "eclipse-dpp": {
-  "checked": "2026-11-30T19:21:45Z",
-  "hash": "0e7c2f97b270f2ba3c3698f1e9cf7b4f8bc6f631c40e8b8eaf5a3e4bb3385043"
+  "checked": "2026-12-02T02:45:12Z",
+  "hash": "6f48684e3910880267b34d6730a11248485687e92314e09c8d6f93f045ec51ba"
  },
  "gefeg-batterypass-ready": {
-  "checked": "2026-11-30T19:21:45Z",
-  "hash": "6a17016b3bae9a6a8e69bc272cd8edee58038ac65bc699af687f539357d6e0cf"
+  "checked": "2026-12-02T02:45:12Z",
+  "hash": "32b7d7bd7ac32317c6991b80eab85b63cfdf6b855fdd9a6715499566f6bd1ca1"
  },
  "idta-templates": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": [
    "Artificial Intelligence Dataset",
    "Artificial Intelligence Deployment",
@@ -1893,7 +1893,7 @@
   ]
  },
  "idta-templates-issues": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": [
    "admin-shell-io/submodel-templates#120@2026-10-29T10:32:44Z",
    "admin-shell-io/submodel-templates#124@2026-09-02T19:26:01Z",
@@ -2013,6 +2013,7 @@
    "admin-shell-io/submodel-templates#366@2026-11-18T17:06:41Z",
    "admin-shell-io/submodel-templates#367@2026-11-18T17:16:04Z",
    "admin-shell-io/submodel-templates#368@2026-11-20T14:52:48Z",
+   "admin-shell-io/submodel-templates#369@2026-12-01T08:39:09Z",
    "admin-shell-io/submodel-templates#58@2026-09-25T14:30:26Z",
    "admin-shell-io/submodel-templates#75@2026-10-29T10:32:41Z",
    "admin-shell-io/submodel-templates#77@2026-10-29T11:05:49Z",
@@ -2020,22 +2021,22 @@
   ]
  },
  "iirds-models-issues": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": []
  },
  "iirds-models-releases": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": [
    "129019841",
    "54592848"
   ]
  },
  "iirds-news": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "hash": "077b8a1e0628dd66e0bba6129809ba67f733729c39bc97efd9073d88f97480b9"
  },
  "iirds-spec-issues": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": [
    "iirds-consortium/specification#25@2026-08-24T08:52:12Z",
    "iirds-consortium/specification#26@2026-08-24T08:52:11Z",
@@ -2049,7 +2050,7 @@
   ]
  },
  "iirds-spec-releases": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": [
    "129021069",
    "260543540",
@@ -2057,27 +2058,27 @@
   ]
  },
  "ipk-dpp-page": {
-  "checked": "2026-11-30T19:21:45Z",
-  "hash": "25e7aab5d5d34b947da17c77df5d4837ef4fbb9c2c9073db0ed2a874705cf59c"
+  "checked": "2026-12-02T02:45:12Z",
+  "hash": "4302d0d84b422af12b0c61a069cf8d5926b97e0e27661fefc3d93fc67e665473"
  },
  "ipk-dpp-standards-release": {
-  "checked": "2026-11-30T19:21:45Z",
-  "hash": "9ba6bb073e7bbc83281c40fd40c55d44d2fe7d00982111b5fce8a56a1282cc66"
+  "checked": "2026-12-02T02:45:12Z",
+  "hash": "3fa8c703e191422a499203c16130772fb50e403e29e08a183f177916e4076112"
  },
  "nlnet-calls": {
-  "checked": "2026-11-30T19:21:45Z",
-  "hash": "315135d996e523a5a0acef46729e40453837d663718fb7897a1e5d63fb88e878"
+  "checked": "2026-12-02T02:45:12Z",
+  "hash": "4450d8401a38faadd80b359ca724f523c662b544235d8083eff6f7f00e11780a"
  },
  "vdi2770-issues": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": []
  },
  "vdi2770-programme": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "hash": "8586234267bcaa02204afba6c4f1ace46dfdcea16f4dd221bc3ecd916c86b266"
  },
  "vdi2770-releases": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "seen": [
    "137851639",
    "57780092",
@@ -2090,7 +2091,7 @@
   ]
  },
  "vdi2770-schema-file": {
-  "checked": "2026-11-30T19:21:45Z",
+  "checked": "2026-12-02T02:45:12Z",
   "hash": "f7a704fe4bba095eaa4e95be0b9853205412301ad09c4bcffb4c5f0f666cb805"
  }
 }
