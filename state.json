@@ -1,6 +1,42 @@
 {
  "_events": [
   {
+   "date": "2026-12-04T14:56:06Z",
+   "source": "iirds.org news page",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://www.iirds.org/news/"
+  },
+  {
+   "date": "2026-12-04T14:56:06Z",
+   "source": "IDTA submodel template issue activity",
+   "title": "submodel-templates#371 No normative rule for selecting the submodel template version via the semanticId",
+   "url": "https://github.com/admin-shell-io/submodel-templates/issues/371"
+  },
+  {
+   "date": "2026-12-04T14:56:06Z",
+   "source": "Digital Data Chain Consortium news",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://digitaldatachain.com/news/"
+  },
+  {
+   "date": "2026-12-04T14:56:06Z",
+   "source": "Fraunhofer IPK Digital Product Passport page (carries no repository link today)",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html"
+  },
+  {
+   "date": "2026-12-04T14:56:06Z",
+   "source": "Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html"
+  },
+  {
+   "date": "2026-12-04T14:56:06Z",
+   "source": "GEFEG BatteryPass Ready, the test environment that partner names",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://batterypass-ready.gefeg.com/"
+  },
+  {
    "date": "2026-12-03T07:33:34Z",
    "source": "IDTA submodel template issue activity",
    "title": "submodel-templates#370 Predictive Maintenance 1.0: ConceptDescription of ConditionName published under the RULCondition id",
@@ -1763,50 +1799,14 @@
    "source": "IDTA submodel template issue activity",
    "title": "submodel-templates#313 Same idShort for SML and SMC ProductClassifications lead to misinterpretations",
    "url": "https://github.com/admin-shell-io/submodel-templates/issues/313"
-  },
-  {
-   "date": "2026-09-26T11:29:56Z",
-   "source": "IDTA submodel template issue activity",
-   "title": "submodel-templates#333 Smt bugfix automation",
-   "url": "https://github.com/admin-shell-io/submodel-templates/pull/333"
-  },
-  {
-   "date": "2026-09-26T11:29:56Z",
-   "source": "IDTA submodel template issue activity",
-   "title": "submodel-templates#124 Carbon Footprint 1.0: Cardinality of PcfCalculationMethods is wrong",
-   "url": "https://github.com/admin-shell-io/submodel-templates/issues/124"
-  },
-  {
-   "date": "2026-09-26T11:29:56Z",
-   "source": "IDTA submodel template issue activity",
-   "title": "submodel-templates#58 CD's with filled 'category' which is depricated and not supported by API (SMT Service Request Notification)",
-   "url": "https://github.com/admin-shell-io/submodel-templates/issues/58"
-  },
-  {
-   "date": "2026-09-26T11:29:56Z",
-   "source": "IDTA submodel template issue activity",
-   "title": "submodel-templates#332 Smt bugfixes",
-   "url": "https://github.com/admin-shell-io/submodel-templates/pull/332"
-  },
-  {
-   "date": "2026-09-26T11:29:56Z",
-   "source": "Digital Data Chain Consortium news",
-   "title": "page changed \u2014 worth a look",
-   "url": "https://digitaldatachain.com/news/"
-  },
-  {
-   "date": "2026-09-25T11:55:06Z",
-   "source": "IDTA submodel template issue activity",
-   "title": "submodel-templates#332 Smt bugfixes",
-   "url": "https://github.com/admin-shell-io/submodel-templates/pull/332"
   }
  ],
  "aas-test-engines": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": []
  },
  "basyx-python": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": [
    "131507958",
    "190143295",
@@ -1820,19 +1820,19 @@
   ]
  },
  "ddcc-news": {
-  "checked": "2026-12-03T07:33:34Z",
-  "hash": "ad8948284b26cf0d553466e08397e712d8b49b5e88e90c804ddd0f377a7442a4"
+  "checked": "2026-12-04T14:56:06Z",
+  "hash": "57e73d9f8e64ae15a1bbdea85e889705ce79e1e4e4bd844a90608ddb12a6a768"
  },
  "eclipse-dpp": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "hash": "6f48684e3910880267b34d6730a11248485687e92314e09c8d6f93f045ec51ba"
  },
  "gefeg-batterypass-ready": {
-  "checked": "2026-12-03T07:33:34Z",
-  "hash": "32b7d7bd7ac32317c6991b80eab85b63cfdf6b855fdd9a6715499566f6bd1ca1"
+  "checked": "2026-12-04T14:56:06Z",
+  "hash": "3e9013961ff8a4a719a0633d116c310f800c101906ee8a075d31ec59050be5b4"
  },
  "idta-templates": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": [
    "Artificial Intelligence Dataset",
    "Artificial Intelligence Deployment",
@@ -1893,7 +1893,7 @@
   ]
  },
  "idta-templates-issues": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": [
    "admin-shell-io/submodel-templates#120@2026-10-29T10:32:44Z",
    "admin-shell-io/submodel-templates#124@2026-09-02T19:26:01Z",
@@ -2015,6 +2015,7 @@
    "admin-shell-io/submodel-templates#368@2026-11-20T14:52:48Z",
    "admin-shell-io/submodel-templates#369@2026-12-01T08:39:09Z",
    "admin-shell-io/submodel-templates#370@2026-12-02T16:03:06Z",
+   "admin-shell-io/submodel-templates#371@2026-12-03T11:26:03Z",
    "admin-shell-io/submodel-templates#58@2026-09-25T14:30:26Z",
    "admin-shell-io/submodel-templates#75@2026-10-29T10:32:41Z",
    "admin-shell-io/submodel-templates#77@2026-10-29T11:05:49Z",
@@ -2022,22 +2023,22 @@
   ]
  },
  "iirds-models-issues": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": []
  },
  "iirds-models-releases": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": [
    "129019841",
    "54592848"
   ]
  },
  "iirds-news": {
-  "checked": "2026-12-03T07:33:34Z",
-  "hash": "077b8a1e0628dd66e0bba6129809ba67f733729c39bc97efd9073d88f97480b9"
+  "checked": "2026-12-04T14:56:06Z",
+  "hash": "ad776e7881c0ef69df2ee997617b2bb6bcdcced0e95e22594c09665215d93381"
  },
  "iirds-spec-issues": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": [
    "iirds-consortium/specification#25@2026-08-24T08:52:12Z",
    "iirds-consortium/specification#26@2026-08-24T08:52:11Z",
@@ -2051,7 +2052,7 @@
   ]
  },
  "iirds-spec-releases": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": [
    "129021069",
    "260543540",
@@ -2059,19 +2060,19 @@
   ]
  },
  "ipk-dpp-page": {
-  "checked": "2026-12-03T07:33:34Z",
-  "hash": "6fdec73d2b536183acb2268d56a9844eed3058d329e371a5bae2db7cf9f8921b"
+  "checked": "2026-12-04T14:56:06Z",
+  "hash": "293eecb889cfc3ef9721acad2af1edeeed0d466f3b361d2d453392f8680a7951"
  },
  "ipk-dpp-standards-release": {
-  "checked": "2026-12-03T07:33:34Z",
-  "hash": "c65d462d5a5e1e6a4723edefb8676184aa0c5e7d115c93283d1c4335cf3e59b7"
+  "checked": "2026-12-04T14:56:06Z",
+  "hash": "6eca160dc10280099dd1b5da97829a821f623eb1c62a3b7a942943797c438ae1"
  },
  "nlnet-calls": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "hash": "4450d8401a38faadd80b359ca724f523c662b544235d8083eff6f7f00e11780a"
  },
  "vdi2770-issues": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": []
  },
  "vdi2770-programme": {
@@ -2079,7 +2080,7 @@
   "hash": "8586234267bcaa02204afba6c4f1ace46dfdcea16f4dd221bc3ecd916c86b266"
  },
  "vdi2770-releases": {
-  "checked": "2026-12-03T07:33:34Z",
+  "checked": "2026-12-04T14:56:06Z",
   "seen": [
    "137851639",
    "57780092",

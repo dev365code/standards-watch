@@ -5,6 +5,12 @@ Subscribe via [feed.xml](feed.xml) in any RSS reader.
 
 ## Latest
 
+- **2026-12-04** · [page changed — worth a look](https://www.iirds.org/news/) · iirds.org news page
+- **2026-12-04** · [submodel-templates#371 No normative rule for selecting the submodel template version via the semanticId](https://github.com/admin-shell-io/submodel-templates/issues/371) · IDTA submodel template issue activity
+- **2026-12-04** · [page changed — worth a look](https://digitaldatachain.com/news/) · Digital Data Chain Consortium news
+- **2026-12-04** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html) · Fraunhofer IPK Digital Product Passport page \(carries no repository link today\)
+- **2026-12-04** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html) · Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system
+- **2026-12-04** · [page changed — worth a look](https://batterypass-ready.gefeg.com/) · GEFEG BatteryPass Ready, the test environment that partner names
 - **2026-12-03** · [submodel-templates#370 Predictive Maintenance 1.0: ConceptDescription of ConditionName published under the RULCondition id](https://github.com/admin-shell-io/submodel-templates/issues/370) · IDTA submodel template issue activity
 - **2026-12-03** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html) · Fraunhofer IPK Digital Product Passport page \(carries no repository link today\)
 - **2026-12-03** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html) · Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system
@@ -39,33 +45,27 @@ Subscribe via [feed.xml](feed.xml) in any RSS reader.
 - **2026-11-24** · [page changed — worth a look](https://dpp.eclipse.org/) · Eclipse Digital Product Passport project page
 - **2026-11-23** · [page changed — worth a look](https://nlnet.nl/propose/) · NLnet open calls page
 - **2026-11-23** · [page changed — worth a look](https://www.iirds.org/news/) · iirds.org news page
-- **2026-11-23** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html) · Fraunhofer IPK Digital Product Passport page \(carries no repository link today\)
-- **2026-11-23** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html) · Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system
-- **2026-11-21** · [page changed — worth a look](https://digitaldatachain.com/news/) · Digital Data Chain Consortium news
-- **2026-11-21** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html) · Fraunhofer IPK Digital Product Passport page \(carries no repository link today\)
-- **2026-11-21** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html) · Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system
-- **2026-11-20** · [submodel-templates#338 Bugfix Battery MaterialComposition 1.0.3](https://github.com/admin-shell-io/submodel-templates/pull/338) · IDTA submodel template issue activity
 
 ## Watched sources
 
 | source | kind | last checked |
 |---|---|---|
-| iiRDS specification releases | gh\_releases | 2026-12-03T07:33 |
-| iiRDS models releases | gh\_releases | 2026-12-03T07:33 |
-| iiRDS spec issue activity | gh\_issues | 2026-12-03T07:33 |
-| iiRDS models issue activity | gh\_issues | 2026-12-03T07:33 |
-| VDI 2770 reference implementation releases | gh\_releases | 2026-12-03T07:33 |
-| IDTA submodel templates \(published\) | gh\_dir | 2026-12-03T07:33 |
-| BaSyx Python SDK releases | gh\_releases | 2026-12-03T07:33 |
-| AAS test engines releases | gh\_releases | 2026-12-03T07:33 |
-| NLnet open calls page | html | 2026-12-03T07:33 |
-| iirds.org news page | html | 2026-12-03T07:33 |
-| VDI 2770 reference implementation issue activity | gh\_issues | 2026-12-03T07:33 |
-| IDTA submodel template issue activity | gh\_issues | 2026-12-03T07:33 |
-| Digital Data Chain Consortium news | html | 2026-12-03T07:33 |
+| iiRDS specification releases | gh\_releases | 2026-12-04T14:56 |
+| iiRDS models releases | gh\_releases | 2026-12-04T14:56 |
+| iiRDS spec issue activity | gh\_issues | 2026-12-04T14:56 |
+| iiRDS models issue activity | gh\_issues | 2026-12-04T14:56 |
+| VDI 2770 reference implementation releases | gh\_releases | 2026-12-04T14:56 |
+| IDTA submodel templates \(published\) | gh\_dir | 2026-12-04T14:56 |
+| BaSyx Python SDK releases | gh\_releases | 2026-12-04T14:56 |
+| AAS test engines releases | gh\_releases | 2026-12-04T14:56 |
+| NLnet open calls page | html | 2026-12-04T14:56 |
+| iirds.org news page | html | 2026-12-04T14:56 |
+| VDI 2770 reference implementation issue activity | gh\_issues | 2026-12-04T14:56 |
+| IDTA submodel template issue activity | gh\_issues | 2026-12-04T14:56 |
+| Digital Data Chain Consortium news | html | 2026-12-04T14:56 |
 | VDI 2770 XML schema file \(byte hash of the file itself, not its page\) | html | 2026-12-03T07:33 |
-| Fraunhofer IPK Digital Product Passport page \(carries no repository link today\) | html | 2026-12-03T07:33 |
-| Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system | html | 2026-12-03T07:33 |
-| GEFEG BatteryPass Ready, the test environment that partner names | html | 2026-12-03T07:33 |
+| Fraunhofer IPK Digital Product Passport page \(carries no repository link today\) | html | 2026-12-04T14:56 |
+| Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system | html | 2026-12-04T14:56 |
+| GEFEG BatteryPass Ready, the test environment that partner names | html | 2026-12-04T14:56 |
 | VDI 2770 guideline programme \(a draft would appear here first\) | page | 2026-12-03T07:33 |
-| Eclipse Digital Product Passport project page | html | 2026-12-03T07:33 |
+| Eclipse Digital Product Passport project page | html | 2026-12-04T14:56 |
