@@ -1,6 +1,30 @@
 {
  "_events": [
   {
+   "date": "2026-12-18T12:53:18Z",
+   "source": "Digital Data Chain Consortium news",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://digitaldatachain.com/news/"
+  },
+  {
+   "date": "2026-12-18T12:53:18Z",
+   "source": "Fraunhofer IPK Digital Product Passport page (carries no repository link today)",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html"
+  },
+  {
+   "date": "2026-12-18T12:53:18Z",
+   "source": "Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html"
+  },
+  {
+   "date": "2026-12-18T12:53:18Z",
+   "source": "GEFEG BatteryPass Ready, the test environment that partner names",
+   "title": "page changed \u2014 worth a look",
+   "url": "https://batterypass-ready.gefeg.com/"
+  },
+  {
    "date": "2026-12-17T13:15:13Z",
    "source": "IDTA submodel template issue activity",
    "title": "submodel-templates#379 Battery Passport - MaterialComposition 1.0.3",
@@ -1775,38 +1799,14 @@
    "source": "NLnet open calls page",
    "title": "page changed \u2014 worth a look",
    "url": "https://nlnet.nl/propose/"
-  },
-  {
-   "date": "2026-10-15T11:35:28Z",
-   "source": "IDTA submodel template issue activity",
-   "title": "submodel-templates#338 Bugfix Battery MaterialComposition 1.0.3",
-   "url": "https://github.com/admin-shell-io/submodel-templates/pull/338"
-  },
-  {
-   "date": "2026-10-15T11:35:28Z",
-   "source": "Digital Data Chain Consortium news",
-   "title": "page changed \u2014 worth a look",
-   "url": "https://digitaldatachain.com/news/"
-  },
-  {
-   "date": "2026-10-15T11:35:28Z",
-   "source": "Fraunhofer IPK Digital Product Passport page (carries no repository link today)",
-   "title": "page changed \u2014 worth a look",
-   "url": "https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html"
-  },
-  {
-   "date": "2026-10-15T11:35:28Z",
-   "source": "Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system",
-   "title": "page changed \u2014 worth a look",
-   "url": "https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html"
   }
  ],
  "aas-test-engines": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": []
  },
  "basyx-python": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": [
    "131507958",
    "190143295",
@@ -1820,19 +1820,19 @@
   ]
  },
  "ddcc-news": {
-  "checked": "2026-12-17T13:15:13Z",
-  "hash": "18d3399e84ddcad208a1bb6795d446d120f433cc7f552ba58130101d4693bff2"
+  "checked": "2026-12-18T12:53:18Z",
+  "hash": "8e5bbbf96782394a3260ef719affd0d10f9d7f7440392bba48f782264183eb56"
  },
  "eclipse-dpp": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "hash": "96d449fa54a9e2c23e8c30f22f86afc4452fe523493403d2f342567c32b1e3a2"
  },
  "gefeg-batterypass-ready": {
-  "checked": "2026-12-17T13:15:13Z",
-  "hash": "b2a33dd15c7a78523de78dd429bbae9b10eea92592dd1ae608291700680e91d6"
+  "checked": "2026-12-18T12:53:18Z",
+  "hash": "8a804222111a36cf2a7b9a7874770bde4b1f3f85f0af8f3849429ece7c761255"
  },
  "idta-templates": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": [
    "Artificial Intelligence Dataset",
    "Artificial Intelligence Deployment",
@@ -1895,7 +1895,7 @@
   ]
  },
  "idta-templates-issues": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": [
    "admin-shell-io/submodel-templates#110@2026-12-10T10:49:41Z",
    "admin-shell-io/submodel-templates#120@2026-10-29T10:32:44Z",
@@ -2047,22 +2047,22 @@
   ]
  },
  "iirds-models-issues": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": []
  },
  "iirds-models-releases": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": [
    "129019841",
    "54592848"
   ]
  },
  "iirds-news": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "hash": "4f27f91fc71b4374c13752ddef5757e4f4ecbcc77581241857d48c1f530c2df6"
  },
  "iirds-spec-issues": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": [
    "iirds-consortium/specification#25@2026-08-24T08:52:12Z",
    "iirds-consortium/specification#26@2026-08-24T08:52:11Z",
@@ -2076,7 +2076,7 @@
   ]
  },
  "iirds-spec-releases": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": [
    "129021069",
    "260543540",
@@ -2084,19 +2084,19 @@
   ]
  },
  "ipk-dpp-page": {
-  "checked": "2026-12-17T13:15:13Z",
-  "hash": "d49a5a34ae2ffe57a11cb4665e3c79cb138887b010c1f2625dc258bb29b3d196"
+  "checked": "2026-12-18T12:53:18Z",
+  "hash": "a7def85a8caa65e9a18fdd3869a3fa3ced140e0cd0d3e9fae596419ac8025528"
  },
  "ipk-dpp-standards-release": {
-  "checked": "2026-12-17T13:15:13Z",
-  "hash": "b9c1b5db3033cf6c79d0e06dbdbfa8279873dd1790fe53dde70153b2312f87f8"
+  "checked": "2026-12-18T12:53:18Z",
+  "hash": "6f9647658f2919f0048dc12e91aa83ce83b50843bccc5d0b4f01aeddcafb6750"
  },
  "nlnet-calls": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "hash": "db6e84e96887ffe75eca88d0ee627f73e6db3277b497b4fefb603fbd2951e3d8"
  },
  "vdi2770-issues": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": []
  },
  "vdi2770-programme": {
@@ -2104,7 +2104,7 @@
   "hash": "f82f46a70e1ab5a16e272ffc6b445affeb480f3cd261e8edbec6935f9d754a61"
  },
  "vdi2770-releases": {
-  "checked": "2026-12-17T13:15:13Z",
+  "checked": "2026-12-18T12:53:18Z",
   "seen": [
    "137851639",
    "57780092",
