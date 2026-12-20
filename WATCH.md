@@ -5,6 +5,9 @@ Subscribe via [feed.xml](feed.xml) in any RSS reader.
 
 ## Latest
 
+- **2026-12-20** · [page changed — worth a look](https://www.iirds.org/news/) · iirds.org news page
+- **2026-12-20** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html) · Fraunhofer IPK Digital Product Passport page \(carries no repository link today\)
+- **2026-12-20** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html) · Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system
 - **2026-12-19** · [page changed — worth a look](https://digitaldatachain.com/news/) · Digital Data Chain Consortium news
 - **2026-12-19** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html) · Fraunhofer IPK Digital Product Passport page \(carries no repository link today\)
 - **2026-12-19** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html) · Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system
@@ -42,30 +45,27 @@ Subscribe via [feed.xml](feed.xml) in any RSS reader.
 - **2026-12-10** · [submodel-templates#134 SM Nameplate: MarkingAdditionalText better MLP ?](https://github.com/admin-shell-io/submodel-templates/issues/134) · IDTA submodel template issue activity
 - **2026-12-10** · [submodel-templates#110 IDTA 02006-3-0 Clarification Nameplate SMT - YearOfConstruction and DateOfManufacture](https://github.com/admin-shell-io/submodel-templates/issues/110) · IDTA submodel template issue activity
 - **2026-12-10** · [submodel-templates#92 SMT DigitalNameplate V3 \(IDTA 02006-3-0\) AddressInformation does not exist](https://github.com/admin-shell-io/submodel-templates/issues/92) · IDTA submodel template issue activity
-- **2026-12-10** · [submodel-templates#377 AID 1.2.2 Release](https://github.com/admin-shell-io/submodel-templates/pull/377) · IDTA submodel template issue activity
-- **2026-12-10** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html) · Fraunhofer IPK Digital Product Passport page \(carries no repository link today\)
-- **2026-12-10** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html) · Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system
 
 ## Watched sources
 
 | source | kind | last checked |
 |---|---|---|
-| iiRDS specification releases | gh\_releases | 2026-12-19T12:19 |
-| iiRDS models releases | gh\_releases | 2026-12-19T12:19 |
-| iiRDS spec issue activity | gh\_issues | 2026-12-19T12:19 |
-| iiRDS models issue activity | gh\_issues | 2026-12-19T12:19 |
-| VDI 2770 reference implementation releases | gh\_releases | 2026-12-19T12:19 |
-| IDTA submodel templates \(published\) | gh\_dir | 2026-12-19T12:19 |
-| BaSyx Python SDK releases | gh\_releases | 2026-12-19T12:19 |
-| AAS test engines releases | gh\_releases | 2026-12-19T12:19 |
-| NLnet open calls page | html | 2026-12-19T12:19 |
-| iirds.org news page | html | 2026-12-19T12:19 |
-| VDI 2770 reference implementation issue activity | gh\_issues | 2026-12-19T12:19 |
-| IDTA submodel template issue activity | gh\_issues | 2026-12-19T12:19 |
+| iiRDS specification releases | gh\_releases | 2026-12-20T12:26 |
+| iiRDS models releases | gh\_releases | 2026-12-20T12:26 |
+| iiRDS spec issue activity | gh\_issues | 2026-12-20T12:26 |
+| iiRDS models issue activity | gh\_issues | 2026-12-20T12:26 |
+| VDI 2770 reference implementation releases | gh\_releases | 2026-12-20T12:26 |
+| IDTA submodel templates \(published\) | gh\_dir | 2026-12-20T12:26 |
+| BaSyx Python SDK releases | gh\_releases | 2026-12-20T12:26 |
+| AAS test engines releases | gh\_releases | 2026-12-20T12:26 |
+| NLnet open calls page | html | 2026-12-20T12:26 |
+| iirds.org news page | html | 2026-12-20T12:26 |
+| VDI 2770 reference implementation issue activity | gh\_issues | 2026-12-20T12:26 |
+| IDTA submodel template issue activity | gh\_issues | 2026-12-20T12:26 |
 | Digital Data Chain Consortium news | html | 2026-12-19T12:19 |
-| VDI 2770 XML schema file \(byte hash of the file itself, not its page\) | html | 2026-12-19T12:19 |
-| Fraunhofer IPK Digital Product Passport page \(carries no repository link today\) | html | 2026-12-19T12:19 |
-| Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system | html | 2026-12-19T12:19 |
-| GEFEG BatteryPass Ready, the test environment that partner names | html | 2026-12-19T12:19 |
-| VDI 2770 guideline programme \(a draft would appear here first\) | page | 2026-12-19T12:19 |
-| Eclipse Digital Product Passport project page | html | 2026-12-19T12:19 |
+| VDI 2770 XML schema file \(byte hash of the file itself, not its page\) | html | 2026-12-20T12:26 |
+| Fraunhofer IPK Digital Product Passport page \(carries no repository link today\) | html | 2026-12-20T12:26 |
+| Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system | html | 2026-12-20T12:26 |
+| GEFEG BatteryPass Ready, the test environment that partner names | html | 2026-12-20T12:26 |
+| VDI 2770 guideline programme \(a draft would appear here first\) | page | 2026-12-20T12:26 |
+| Eclipse Digital Product Passport project page | html | 2026-12-20T12:26 |
