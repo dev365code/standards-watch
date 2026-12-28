@@ -5,6 +5,8 @@ Subscribe via [feed.xml](feed.xml) in any RSS reader.
 
 ## Latest
 
+- **2026-12-28** · [page changed — worth a look](https://nlnet.nl/propose/) · NLnet open calls page
+- **2026-12-28** · [page changed — worth a look](https://digitaldatachain.com/news/) · Digital Data Chain Consortium news
 - **2026-12-27** · [page changed — worth a look](https://digitaldatachain.com/news/) · Digital Data Chain Consortium news
 - **2026-12-25** · [page changed — worth a look](https://nlnet.nl/propose/) · NLnet open calls page
 - **2026-12-24** · [page changed — worth a look](https://nlnet.nl/propose/) · NLnet open calls page
@@ -43,29 +45,27 @@ Subscribe via [feed.xml](feed.xml) in any RSS reader.
 - **2026-12-15** · [submodel-templates#379 Battery Passport - MaterialComposition 1.0.3: add asciidoc documentation](https://github.com/admin-shell-io/submodel-templates/pull/379) · IDTA submodel template issue activity
 - **2026-12-15** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/expertise-and-technologies/industry-trends/circular-economy/digital-product-passport-dpp.html) · Fraunhofer IPK Digital Product Passport page \(carries no repository link today\)
 - **2026-12-15** · [page changed — worth a look](https://www.ipk.fraunhofer.de/en/media/media-information/20260601-die-standards-fuer-den-digitalen-produktpass-sind-da.html) · Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system
-- **2026-12-15** · [page changed — worth a look](https://batterypass-ready.gefeg.com/) · GEFEG BatteryPass Ready, the test environment that partner names
-- **2026-12-15** · [page changed — worth a look](https://dpp.eclipse.org/) · Eclipse Digital Product Passport project page
 
 ## Watched sources
 
 | source | kind | last checked |
 |---|---|---|
-| iiRDS specification releases | gh\_releases | 2026-12-27T13:27 |
-| iiRDS models releases | gh\_releases | 2026-12-27T13:27 |
-| iiRDS spec issue activity | gh\_issues | 2026-12-27T13:27 |
-| iiRDS models issue activity | gh\_issues | 2026-12-27T13:27 |
-| VDI 2770 reference implementation releases | gh\_releases | 2026-12-27T13:27 |
-| IDTA submodel templates \(published\) | gh\_dir | 2026-12-27T13:27 |
-| BaSyx Python SDK releases | gh\_releases | 2026-12-27T13:27 |
-| AAS test engines releases | gh\_releases | 2026-12-27T13:27 |
-| NLnet open calls page | html | 2026-12-27T13:27 |
-| iirds.org news page | html | 2026-12-27T13:27 |
-| VDI 2770 reference implementation issue activity | gh\_issues | 2026-12-27T13:27 |
-| IDTA submodel template issue activity | gh\_issues | 2026-12-27T13:27 |
-| Digital Data Chain Consortium news | html | 2026-12-27T13:27 |
-| VDI 2770 XML schema file \(byte hash of the file itself, not its page\) | html | 2026-12-27T13:27 |
-| Fraunhofer IPK Digital Product Passport page \(carries no repository link today\) | html | 2026-12-27T13:27 |
-| Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system | html | 2026-12-27T13:27 |
-| GEFEG BatteryPass Ready, the test environment that partner names | html | 2026-12-27T13:27 |
-| VDI 2770 guideline programme \(a draft would appear here first\) | page | 2026-12-27T13:27 |
-| Eclipse Digital Product Passport project page | html | 2026-12-27T13:27 |
+| iiRDS specification releases | gh\_releases | 2026-12-28T16:48 |
+| iiRDS models releases | gh\_releases | 2026-12-28T16:48 |
+| iiRDS spec issue activity | gh\_issues | 2026-12-28T16:48 |
+| iiRDS models issue activity | gh\_issues | 2026-12-28T16:48 |
+| VDI 2770 reference implementation releases | gh\_releases | 2026-12-28T16:48 |
+| IDTA submodel templates \(published\) | gh\_dir | 2026-12-28T16:48 |
+| BaSyx Python SDK releases | gh\_releases | 2026-12-28T16:48 |
+| AAS test engines releases | gh\_releases | 2026-12-28T16:48 |
+| NLnet open calls page | html | 2026-12-28T16:48 |
+| iirds.org news page | html | 2026-12-28T16:48 |
+| VDI 2770 reference implementation issue activity | gh\_issues | 2026-12-28T16:48 |
+| IDTA submodel template issue activity | gh\_issues | 2026-12-28T16:48 |
+| Digital Data Chain Consortium news | html | 2026-12-28T16:48 |
+| VDI 2770 XML schema file \(byte hash of the file itself, not its page\) | html | 2026-12-28T16:48 |
+| Fraunhofer IPK Digital Product Passport page \(carries no repository link today\) | html | 2026-12-28T16:48 |
+| Fraunhofer IPK release, 2026-06-01, announcing an open-source DPP test system | html | 2026-12-28T16:48 |
+| GEFEG BatteryPass Ready, the test environment that partner names | html | 2026-12-28T16:48 |
+| VDI 2770 guideline programme \(a draft would appear here first\) | page | 2026-12-28T16:48 |
+| Eclipse Digital Product Passport project page | html | 2026-12-28T16:48 |
