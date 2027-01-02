@@ -1802,11 +1802,11 @@
   }
  ],
  "aas-test-engines": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": []
  },
  "basyx-python": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": [
    "131507958",
    "190143295",
@@ -1820,19 +1820,19 @@
   ]
  },
  "ddcc-news": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "hash": "1c43b40dacf75a85953ce0ec96788335af0ceab665f4b73fcbb0df035da2de5e"
  },
  "eclipse-dpp": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "hash": "9535ab922c5c9d2413a0070c520ee6946c324f17aef2d71631d6169e5580d7d9"
  },
  "gefeg-batterypass-ready": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "hash": "8a804222111a36cf2a7b9a7874770bde4b1f3f85f0af8f3849429ece7c761255"
  },
  "idta-templates": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": [
    "Artificial Intelligence Dataset",
    "Artificial Intelligence Deployment",
@@ -1895,7 +1895,7 @@
   ]
  },
  "idta-templates-issues": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": [
    "admin-shell-io/submodel-templates#110@2026-12-10T10:49:41Z",
    "admin-shell-io/submodel-templates#120@2026-10-29T10:32:44Z",
@@ -2048,22 +2048,22 @@
   ]
  },
  "iirds-models-issues": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": []
  },
  "iirds-models-releases": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": [
    "129019841",
    "54592848"
   ]
  },
  "iirds-news": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "hash": "04032f73fd17f8a1a84c070d3cf141f4ecc1a818bc693f79b9394166882311d5"
  },
  "iirds-spec-issues": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": [
    "iirds-consortium/specification#25@2026-08-24T08:52:12Z",
    "iirds-consortium/specification#26@2026-08-24T08:52:11Z",
@@ -2077,7 +2077,7 @@
   ]
  },
  "iirds-spec-releases": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": [
    "129021069",
    "260543540",
@@ -2085,19 +2085,19 @@
   ]
  },
  "ipk-dpp-page": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "hash": "580ad0a08ff801785ff0745e15b685fe8a64ce87b87e83c5bbc33ceb525145eb"
  },
  "ipk-dpp-standards-release": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "hash": "4a39543b7039247da31e6dc3a880944eea7134fcaa70b787860f7f22ff3e9ff5"
  },
  "nlnet-calls": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "hash": "87f468fee3eb94323bd493086340548a6988161a94f5b58fdc866652605af803"
  },
  "vdi2770-issues": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": []
  },
  "vdi2770-programme": {
@@ -2105,7 +2105,7 @@
   "hash": "4e1f4619582cd536e105f19ac1d2b6da44173645f37119ca5bf06d2b445dc06f"
  },
  "vdi2770-releases": {
-  "checked": "2027-01-01T15:01:23Z",
+  "checked": "2027-01-02T13:49:39Z",
   "seen": [
    "137851639",
    "57780092",
